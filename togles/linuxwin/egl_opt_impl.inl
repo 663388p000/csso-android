@@ -59,7 +59,7 @@ static ConVar gl_egl_present_time( "gl_egl_present_time", "1", FCVAR_ARCHIVE, "W
 static ConVar gl_egl_front_buffer( "gl_egl_front_buffer", "0", FCVAR_ARCHIVE, "Experimental low latency single buffer mode (EGL_KHR_mutable_render_buffer + EGL_ANDROID_front_buffer_auto_refresh). Disabled by default; can tear." );
 static ConVar gl_egl_ahb_buffers( "gl_egl_ahb_buffers", "1", FCVAR_ARCHIVE, "Dynamic vertex / index buffers live in AHardwareBuffer memory shared with the GPU (needs GL_EXT_external_buffer). Needs a restart of the video system." );
 static ConVar gl_egl_ahb_buffer_min_kb( "gl_egl_ahb_buffer_min_kb", "16", FCVAR_ARCHIVE, "Smallest dynamic buffer (KB) that gets AHardwareBuffer storage." );
-static ConVar gl_egl_ahb_buffer_slots( "gl_egl_ahb_buffer_slots", "3", FCVAR_ARCHIVE, "AHardwareBuffer slots created up front per dynamic buffer (it can grow to 8 when the GPU is behind)." );
+static ConVar gl_egl_ahb_buffer_slots( "gl_egl_ahb_buffer_slots", "6", FCVAR_ARCHIVE, "AHardwareBuffer slots created up front per dynamic buffer (it can grow to 8 when the GPU is behind)." );
 static ConVar gl_egl_ahb_textures( "gl_egl_ahb_textures", "1", FCVAR_ARCHIVE, "Dynamic RGBA textures live in an AHardwareBuffer (no copy, no ASTC encode on every update). Needs a restart of the video system." );
 static ConVar gl_egl_ahb_tex_min( "gl_egl_ahb_tex_min", "16", FCVAR_ARCHIVE, "Smallest side (pixels) of a dynamic texture that gets AHardwareBuffer storage." );
 static ConVar gl_egl_ahb_tex_wait( "gl_egl_ahb_tex_wait", "0", FCVAR_ARCHIVE, "Legacy tuning switch; AHardwareBuffer texture writes always wait for GPU completion for correctness." );
