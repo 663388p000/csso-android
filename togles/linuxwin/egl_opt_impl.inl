@@ -1381,6 +1381,7 @@ struct EoTex
 	int		 lockCount;
 	int		 lockSlot;
 	bool		 lockActive;
+	bool		 discardHint;
 	char		*cpu;
 	EoTexSlot	slot[ kEoMaxSlots ];
 };
